@@ -1,7 +1,8 @@
 # Welcome to the fake-sender wiki!
 
 ### Why?
-This tool can be used for testing of sms or email sending. You can send messages in FakeSender INSTEAD of real sender or gateway in test environment of your application. You can save your money)
+You can save your money
+This tool can be used for testing of sms or email sending. You can send messages in FakeSender INSTEAD of real sender or gateway in test environment of your application.
 
 ### How to run:
 

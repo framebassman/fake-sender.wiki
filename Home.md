@@ -17,6 +17,6 @@ or just use [docker image](https://hub.docker.com/r/framebassman/fake-sender) fr
 ### How to use:
 Navigate to http://localhost:5050 (if you run it by dotnet) or http://%your docker ip%:5050, and you can see the following:
 
-![FakeSender swagger](https://i.gyazo.com/26768f61cfd98da16d6ac14b4e23ac06.png)
+![FakeSender swagger](https://i.gyazo.com/0db3967a3900f95e19cd060cfea92bdc.png)
 
 This is swagger of FakeSender Api. You can push some message (like sms or email) via this swagger UI via HTTP POST method. FakeSender saves you message. You can get this message via HTTP GET method.

@@ -20,3 +20,9 @@ Navigate to http://localhost:5050 (if you run it by dotnet) or http://%your dock
 ![FakeSender swagger](https://i.gyazo.com/0db3967a3900f95e19cd060cfea92bdc.png)
 
 This is swagger of FakeSender Api. You can push some message (like sms or email) via this swagger UI via HTTP POST method. FakeSender saves you message. You can get this message via HTTP GET method.
+
+| Type | List of emulations of real services |
+| ------------- |:-------------:|
+| sms | [SMS.RU](https://sms.ru)|
+||to be continued..|
+
